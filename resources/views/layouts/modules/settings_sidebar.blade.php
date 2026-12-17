@@ -23,15 +23,6 @@
             </li>
             @endcan
 
-            @can('menu_configuracion')
-            <li>
-                <a href="{{ route('mail.settings') }}" class="side-menu">
-                    <div class="side-menu__icon"> <i data-feather="mail"></i> </div>
-                    <div class="side-menu__title"> CORREO  </div>
-                </a>
-            </li>
-            @endcan
-
             @can('menu_roles')
             <li>
                 <a href="{{ route('roles') }}" class="side-menu">
@@ -75,6 +66,12 @@
             @endcan
 
             @can('menu_procedimientos')
+            <li>
+                <a href="{{ route('tipos-accion') }}" class="side-menu">
+                    <div class="side-menu__icon"> <i data-feather="layers"></i> </div>
+                    <div class="side-menu__title"> TIPOS DE ACCIÓN  </div>
+                </a>
+            </li>
             <li>
                 <a href="{{ route('procedimientos') }}" class="side-menu">
                     <div class="side-menu__icon"> <i data-feather="shield"></i> </div>
